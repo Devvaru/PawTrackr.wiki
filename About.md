@@ -47,6 +47,10 @@
 
 ***
 
+<img src="https://github.com/Devvaru/PawTrackr/assets/109990289/201de09d-2d3e-4c43-a6c0-39691c56f450" width="500">
+
+***
+
 **Image Options: **
 
 **GitHub:**
