@@ -39,7 +39,7 @@
 
 *** 
 
-# 🐾 Meet the PawTrackr team
+# Meet the PawTrackr team
 
 **const { [devvaru](https://github.com/devvaru/), [shivangi0109](https://github.com/shivangi0109/), [kazvee](https://github.com/kazvee/) } = [PawTrackr](https://github.com/Devvaru/PawTrackr)**
 
