@@ -5,9 +5,9 @@
 
 **Full Stack Software Developer**
 
-<img src="https://github.com/kazvee/testpaw/assets/109990289/6ba0c387-ddc1-47d7-8064-2d61fbec9557" width="20"> [https://github.com/Devvaru](https://github.com/Devvaru)
+<img src="https://github.com/Devvaru/PawTrackr/assets/109990289/301d1996-8c22-486c-9ff7-a997d7d2e87b" width="20"> [https://github.com/Devvaru](https://github.com/Devvaru)
 
-<img src="https://github.com/kazvee/testpaw/assets/109990289/0f36a6b8-1c9a-43b1-9a68-6265a9e44656" width="20"> [https://linkedin/in/LINKEDIN](https://linkedin/in/LINKEDIN)
+<img src="https://github.com/Devvaru/PawTrackr/assets/109990289/e007d875-bf40-4661-a2e9-298a9a634d35" width="20"> [https://linkedin/in/LINKEDIN](https://linkedin/in/LINKEDIN)
 
 ***
 
@@ -16,9 +16,9 @@
 
 **Full Stack Software Developer**
 
-<img src="https://github.com/kazvee/testpaw/assets/109990289/f8cf8982-8123-43c7-8265-5b90282f9a81" width="20"> [https://github.com/shivangi0109](https://github.com/shivangi0109)
+<img src="https://github.com/Devvaru/PawTrackr/assets/109990289/6307d394-15c1-4ef7-92a3-1a52d0427e8d" width="20"> [https://github.com/shivangi0109](https://github.com/shivangi0109)
 
-<img src="https://github.com/kazvee/testpaw/assets/109990289/03a83b84-ba5b-4793-84c2-498be955eaea" width="20"> [https://linkedin/in/LINKEDIN](https://linkedin/in/LINKEDIN)
+<img src="https://github.com/Devvaru/PawTrackr/assets/109990289/7c1cd713-a3df-4f68-b883-22af73c7fea8" width="20"> [https://linkedin/in/LINKEDIN](https://linkedin/in/LINKEDIN)
 
 ***
 
@@ -27,9 +27,9 @@
 
 **Full Stack Software Developer**
 
-<img src="https://github.com/kazvee/testpaw/assets/109990289/acd6236e-0af8-4402-afca-6c795da0522e" width="20"> [https://github.com/kazvee](https://github.com/kazvee)
+<img src="https://github.com/Devvaru/PawTrackr/assets/109990289/842f710d-7d7d-4347-a5f7-b5b9cf7cb733" width="20"> [https://github.com/kazvee](https://github.com/kazvee)
 
-<img src="https://github.com/kazvee/testpaw/assets/109990289/0f36a6b8-1c9a-43b1-9a68-6265a9e44656" width="20"> [https://linkedin/in/LINKEDIN](https://linkedin/in/LINKEDIN)
+<img src="https://github.com/Devvaru/PawTrackr/assets/109990289/e007d875-bf40-4661-a2e9-298a9a634d35" width="20"> [https://linkedin/in/LINKEDIN](https://linkedin/in/LINKEDIN)
 
 ***
 
@@ -39,7 +39,7 @@
 
 *** 
 
-# 🐾 Meet the PawTrackr team!
+# 🐾 Meet the PawTrackr team
 
 **const { [devvaru](https://github.com/devvaru/), [shivangi0109](https://github.com/shivangi0109/), [kazvee](https://github.com/kazvee/) } = [PawTrackr](https://github.com/Devvaru/PawTrackr)**
 
@@ -51,7 +51,7 @@
 
 ***
 
-**Image Options: **
+**Image Options:**
 
 **GitHub:**
 1. <img src="https://github.com/Devvaru/PawTrackr/assets/109990289/301d1996-8c22-486c-9ff7-a997d7d2e87b" width="20"> 
